@@ -1,7 +1,7 @@
 services:
   pihole:
     container_name: pihole
-    image: pihole/pihole:2026.02.0@sha256:ee348529cea9601df86ad94d62a39cad26117e1eac9e82d8876aa0ec7fe1ba27
+    image: pihole/pihole:2026.12.0@sha256:dfc42061ef48df869b8ac128ff7a5d4af021d113419ac1458995f100f870d026
     labels:
       - traefik.http.routers.pihole.rule=Host(`pihole.spaceduck.cloud`)
       - traefik.http.services.pihole.loadbalancer.server.port=80
